@@ -17,4 +17,4 @@
 ### Akcje naprawcze:
 1. cykliczne spotkania w celu update'u z postępu pracy każdego członka zespołu, zmotywowania jednostek, które są mniej zaangażowane w projekt oraz ewentualna modyfikacja przydzielonych zadań w zależności od tempa pracy
 2. wspólny wybór zadań z listy **To do** w GitHub Projects dla **Sprintu #2**
-3. po zaimplementowaniu jednej funkcjonalności kod jest sprawdzany i testowany przez inną wyznaczoną osobę
+3. po zaimplementowaniu jednej funkcjonalności kod jest sprawdzany przez inną wyznaczoną osobę
